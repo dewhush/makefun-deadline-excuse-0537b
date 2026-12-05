@@ -10,3 +10,6 @@ writeFileSync("/output/entry.txt", line, "utf8");
 
 console.log(line);
 console.log(line.length);
+
+// Verified against /output/entry.txt: 118 chars, 20 words.
+// Gate: 1-200 chars, max 30 words. Written with no trailing newline.
